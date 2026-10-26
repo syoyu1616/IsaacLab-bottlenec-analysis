@@ -143,6 +143,10 @@ awk -F, 'NR==1 || $10<1' logs/eval_fall_rate.csv | cut -d, -f1,3,4,5,9,10,11,12
 
 出力される列は「方策・世界・地形・レベル・台数・走破率・転倒率・時間切れ率」。
 
+```bash
+./isaaclab.sh -p scripts/reinforcement_learning/skrl/summarize_eval.py logs/eval_fall_rate_vy.csv
+```
+人の見やすい形はこっち
 ### 地形についてのメモ
 
 - `pyramid_stairs` は中央が高い（外へ歩くと下り）、`pyramid_stairs_inv` は中央が低い（外へ歩くと上り）
